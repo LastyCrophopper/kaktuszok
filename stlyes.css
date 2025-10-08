@@ -1,0 +1,172 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #bdeeff;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+header {
+    background-color: #00aaff;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 36px;
+    font-weight: bold;
+    border: 3px solid #088ec3;
+    border-radius: 8px;
+    margin: 8px 0;
+}
+
+header h1 {
+    font-size: 48px;
+    color: white;
+}
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #0077b3;
+    border: 3px solid #088ec3;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+nav a {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    background-color: transparent;
+}
+
+
+nav a:nth-child(1) {
+    background-color: #88ddf0;
+    color: black;
+}
+
+
+aside, section {
+    display: inline-block;
+    vertical-align: top;
+    border: 3px solid #088ec3;
+    border-radius: 8px;
+    margin: 5px;
+    padding: 10px;
+}
+
+aside {
+    width: 300px;
+    background-color: #00aaff;
+}
+
+aside img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+section {
+    width: 630px;
+    background-color: #88ddf0;
+}
+
+section h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+section ol {
+    padding-left: 20px;
+}
+
+section ol li {
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+
+footer {
+    background-color: #00aaff;
+    color: white;
+    text-align: center;
+    padding: 8px 0;
+    margin-top: 10px;
+    border: 3px solid #088ec3;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+
+@media (max-width: 768px) {
+    main {
+        max-width: 95%;
+        margin: 0 auto;
+    }
+
+    nav {
+        flex-direction: column;
+        border-radius: 8px;
+    }
+
+    nav a {
+        padding: 12px 0;
+        border-bottom: 1px solid #088ec3;
+    }
+
+    nav a:last-child {
+        border-bottom: none;
+    }
+
+    aside, section {
+        display: block;
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    aside {
+        order: 1;
+    }
+
+    section {
+        order: 2;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        font-size: 28px;
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 10px 0;
+    }
+
+    section h2 {
+        font-size: 16px;
+    }
+}
